@@ -1,1 +1,0 @@
-# altayibat.github.io
