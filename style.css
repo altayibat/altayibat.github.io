@@ -115,6 +115,11 @@ body {
     display: block;
     padding-top: 10px;
 }
+@media (max-width: 800px) {
+.Rule2, .Block, .Allow {
+    width: 43.3%;
+}
+}
 @media (max-width: 400px) {
 .Rule2, .Block, .Allow {
     width: 87.4%;
