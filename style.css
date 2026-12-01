@@ -78,7 +78,7 @@ body {
 }
  .RIcon2, .BIcon, .AIcon {
     background: #FFE9E3;
-    padding: 40px;
+    padding: 50px 40px;
     border-radius: 20px;
     border: 2px solid #000;
     font-size: 60px;
@@ -109,9 +109,13 @@ body {
 .ASpan {
     background: #4F9A3A;
 }
- .RS, .BP, .AP {
+ .RS, .AS {
     font-weight: 600;
     font-size: 18px;
+    display: block;
+    padding-top: 10px;
+}
+.RP, .AP {
     display: block;
     padding-top: 10px;
 }
