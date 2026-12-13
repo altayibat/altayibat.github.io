@@ -26,7 +26,7 @@ body {
     z-index: 1;
 }
 .Right a, .Center a, .Left a {
-    display:inline-flex;
+    display: inline-flex;
     background: #FFF3DC;
     border-radius: 20px;
     padding: 6px 8px;
@@ -55,22 +55,17 @@ body {
     background: #EAF6E2;
 }
 .Rules, .Blocks, .Allows {
-    padding: 10px 2% 0 0;
-    display: flex;
+    padding: 10px 2% 0;
+    display: grid;
     gap: 10px;
     flex-wrap: wrap;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
 }
 .Allows {
     padding-bottom: 10px;
 }
-.Rules2 {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-}
 .Rule, .Block, .Allow {
     background: #FFFBF2;
-    width: 341px;
     border: 2px solid #000;
     box-shadow: 2px 2px #000;
     border-radius: 20px;
@@ -115,16 +110,6 @@ body {
     font-weight: 600;
     font-size: 16px;
 }
-@media (max-width: 800px) {
-.Rule, .Block, .Allow {
-    width: 44.4%;
-}
-}
-@media (max-width: 400px) {
-.Rule, .Block, .Allow {
-    width: 90.2%;
-}
-}
     </style>
     <meta name="viewport" content="width=device-width">
 </head>
@@ -142,7 +127,6 @@ body {
 </div>
 </div>
 <div class="Rules">
-<div class="Rules2">
 <div class="Rule">
 <div class="RIcon">☪
     <span class="RSpan">الصيام</span>
@@ -176,7 +160,6 @@ body {
 <div class="Rule">
 <div class="RIcon">🛀
     <span class="RSpan">الإستحمام بماء فقط</span>
-</div>
 </div>
 </div>
 </div>
