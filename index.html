@@ -8,75 +8,65 @@ html {
     scroll-behavior: smooth;
 }
 body {
-   background: #FFF3DC;
+   background: white;
    margin: 0;
 }
 .Links {
-    background: #FFF3DC;
-    border: 2px solid #000;
-    border-radius: 20px;
+    background: white;
     display: flex;
+    border-radius: 20px;
+    border: 2px solid #000;
     padding: 5px;
-    gap: 10px;
+    gap: 4px;
     position: fixed;
     top: 40%;
-    right: 0.4%;
+    right: 4px;
     z-index: 1;
     flex-direction: column;
 }
 .Links a {
-    background: #FFF3DC;
     display: inline-flex;
     justify-content: center;
-    align-items: center;
     border-radius: 20px;
-    width: 30px;
-    height: 30px;
-    padding: 0;
+    width: 70px;
+    padding: 2px 2px 0;
     text-decoration: none;
     font-weight: 600;
-    font-size: 16px;
+    font-size: 12px;
     color: #000;
     border: 2px
     solid #000;
-    box-shadow: 2px 2px
-    #000;
-    transition:
-    transform .1s,
-    box-shadow .1s;
 }
-.Links a:active {
-    box-shadow: 0px 0px
-    #000;
-    transform:
-    translate(3px, 3px);
+.Top:hover {
+    background: #FFF3DC;
+    border-radius: 20px;
 }
-.Center a {
+.Center:hover {
     background: #FFE9E3;
+    border-radius: 20px;
 }
-.Bottom a {
+.Bottom:hover {
     background: #EAF6E2;
+    border-radius: 20px;
 }
-.Rules, .Blocks, .Allows {
-    padding: 5px 1% 0;
+.Warnings, .Blocks, .Allows {
+    padding: 4px 4px 0;
     display: grid;
-    gap: 5px;
-    flex-wrap: wrap;
+    gap: 4px;
     grid-template-columns:
-    repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+    repeat(auto-fill,
+    minmax(min(100%, 260px), 1fr));
 }
 .Allows {
-    padding-bottom: 5px;
+    padding-bottom: 4px;
 }
-.Rule, .Block, .Allow {
-    background: #FFFBF2;
+.Warning, .Block, .Allow {
     border: 2px solid #000;
-    box-shadow: 2px 2px #000;
     border-radius: 20px;
     padding: 10px 14px;
     position: relative;
 }
-.RIcon, .BIcon, .AIcon {
+.WIcon, .BIcon, .AIcon {
     background: #FFF3DC;
     padding: 50px;
     border-radius: 20px;
@@ -90,7 +80,7 @@ body {
 .AIcon {
     background: #EAF6E2;
 }
-.RSpan, .BSpan, .ASpan {
+.WSpan, .BSpan, .ASpan {
     background: #DA9F03;
     font-weight: 600;
     font-size: 14px;
@@ -108,7 +98,7 @@ body {
 .ASpan {
     background: #4F9A3A;
 }
- .RS, .AS {
+.WS, .AS {
     display: block;
     padding-top: 10px;
     font-weight: 600;
@@ -120,266 +110,208 @@ body {
 <body>
 <div class="Links">
 <div class="Top">
-    <a href="#">📌</a>
+    <a href="#Warnings">التنبيهات ⚠️</a>
 </div>
 <div class="Center">
-    <a href="#Blocks">🚫</a>
+    <a href="#Blocks">الممنوعات 🍅</a>
 </div>
 
 <div class="Bottom">
-    <a href="#Allows">✅</a>
-</div>
-</div>
-<div class="Rules">
-<div class="Rule">
-<div class="RIcon">☪
-    <span class="RSpan">الصيام</span>
-</div>
-    <span class="RS">صيام عدد ساعات كتير مثل صيام رمضان ومن لا يقدر لا يأكل إلا عند الجوع لحد الشبع - الشرب عند العطش ومجرد رشفات لسد العطش</span>
-</div>
-<div class="Rule">
-<div class="RIcon">💊
-    <span class="RSpan">الأدويه</span>
-</div>
-    <span class="RS">ممنوع أي عقار أو دواء أو مكمل غذائي أو مسكن أو خافض حراره أو فيتامينات للجسم - مسموح بالدهانات على الإصابات والكدمات والإلتواحات</span>
-</div>
-<div class="Rule">
-<div class="RIcon">🧪
-    <span class="RSpan">المبيدات</span>
-</div>
-    <span class="RS">إن يكون خالي من بقايا المبيدات والمخصبات</span>
-</div>
-<div class="Rule">
-<div class="RIcon">🥩
-    <span class="RSpan">اللحوم</span>
-</div>
-    <span class="RS">ممنوع لحوم المزارع - اللحوم 2 لـ3 مرات بالإسبوع</span>
-</div>
-<div class="Rule">
-<div class="RIcon">🌾
-    <span class="RSpan">الحبوب</span>
-</div>
-    <span class="RS">الأصل بالحبوب الطحن - العجن - التخمير - التسويه</span>
-</div>
-<div class="Rule">
-<div class="RIcon">🛀
-    <span class="RSpan">الإستحمام بماء فقط</span>
-</div>
+    <a href="#Allows">المسموحات 🌾</a>
 </div>
 </div>
 <div class="Lists">
+<div id="Warnings" class="Warnings">
+<div class="Warning">
+<div class="WIcon">🤍</div>
+    <span class="WSpan">نظام الطيبات</span>
+    <span class="WS">للعالم البروفيسور الدكتور ضياء العوضي رحمه الله</span>
+</div>
+<div class="Warning">
+<div class="WIcon">☪</div>
+    <span class="WSpan">الصيام</span>
+    <span class="WS">صيام عدد ساعات كتير مثل صيام رمضان وكل الصيام الآخرى ومن لا يقدر لا يأكل إلا عند الجوع لحد الشبع - الشرب عند العطش ومجرد رشفات لسد العطش</span>
+</div>
+<div class="Warning">
+<div class="WIcon">💊</div>
+    <span class="WSpan">الأدويه</span>
+    <span class="WS">ممنوع أي عقار أو دواء أو مكمل غذائي أو مسكن أو خافض حراره أو فيتامينات أو كيماويات أو تطعيمات للجسم - مسموح بالدهانات على الإصابات والكدمات والإلتواحات</span>
+</div>
+<div class="Warning">
+<div class="WIcon">🧪</div>
+    <span class="WSpan">المبيدات</span>
+    <span class="WS">إن يكون خالي من بقايا المبيدات والمخصبات</span>
+</div>
+<div class="Warning">
+<div class="WIcon">🥩</div>
+    <span class="WSpan">اللحوم</span>
+    <span class="WS">ممنوع لحوم المزارع - الحمام لا يأكل إلا الحبوب - الخروف والماعز والجاموس والبقر لا تأكل إلا الخضار ممنوع ياكلو أعلاف - اللحوم 2 لـ3 مرات بالإسبوع</span>
+</div>
+<div class="Warning">
+<div class="WIcon">🌾</div>
+    <span class="WSpan">الحبوب</span>
+    <span class="WS">بلاش الفريك والبليله لإن الأصل بالحبوب الطحن - العجن - التخمير - التسويه</span>
+</div>
+<div class="Warning">
+<div class="WIcon">🛀</div>
+    <span class="WSpan">الإستحمام بماء فقط</span>
+</div>
+</div>
 <div id="Blocks" class="Blocks">
 <div class="Block">
-<div class="BIcon">🥖
+<div class="BIcon">🥖</div>
     <span class="BSpan">كل الدقيق = الأبيض - الشوفان - الذره</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🍝
+<div class="BIcon">🍝</div>
     <span class="BSpan">كل المكرونات</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🍅
+<div class="BIcon">🍅</div>
     <span class="BSpan">كل الخضار</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🫘
+<div class="BIcon">🫘</div>
     <span class="BSpan">كل البقول</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🌱
+<div class="BIcon">🌱</div>
     <span class="BSpan">كل القشور والبذور</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🍬
+<div class="BIcon">🍬</div>
     <span class="BSpan">كل الحلويات</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🥭
+<div class="BIcon">🥭</div>
     <span class="BSpan">كل الفواكه</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🥛
+<div class="BIcon">🥛</div>
     <span class="BSpan">كل اللبن</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🧀
+<div class="BIcon">🧀</div>
     <span class="BSpan">كل الجبن</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🍹
+<div class="BIcon">🍹</div>
     <span class="BSpan">كل عصائر الفواكه الفريش</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🧃
+<div class="BIcon">🧃</div>
     <span class="BSpan">كل العصائر المعلبات والبودره</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🍺
+<div class="BIcon">🍺</div>
     <span class="BSpan">كل المياه الغازيه</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🌰
+<div class="BIcon">🌰</div>
     <span class="BSpan">كل المكسرات</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🐓
+<div class="BIcon">🐓</div>
     <span class="BSpan">كل الدواجن</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🥩
+<div class="BIcon">🥩</div>
     <span class="BSpan">كل كبد الدواجن</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🥚
+<div class="BIcon">🥚</div>
     <span class="BSpan">كل البيض</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🐟
+<div class="BIcon">🐟</div>
     <span class="BSpan">كل السمك</span>
 </div>
-</div>
 <div class="Block">
-<div class="BIcon">🦐
+<div class="BIcon">🦐</div>
     <span class="BSpan">كل القشريات</span>
-</div>
 </div>
 </div>
 <div id="Allows" class="Allows">
 <div class="Allow">
-<div class="AIcon">🛒
+<div class="AIcon">🛒</div>
     <span class="ASpan">الأساسيات يوميا</span>
-</div>
     <span class="AS">الرز - البطاطس - الزيت - السكر - التمر</span>
 </div>
 <div class="Allow">
-<div class="AIcon">♾️
+<div class="AIcon">♾️</div>
     <span class="ASpan">أكلات تتكرر بأي وقت</span>
-</div>
     <span class="AS">العسل - العسل الإسود - النوتيلا</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🌾
+<div class="AIcon">🌾</div>
     <span class="ASpan">الحبوب</span>
-</div>
     <span class="AS">عيش كامل الحبه = توست ريتش بيك بالرده - أفضلهم الرز الأبيض - البني - البسمتي - التايلندي = محشي ممبار - القمح برغل أو ما شابه - الذره السويت كورن - البوب كورن - كوز الذره - الشعير - النشا</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🥔
+<div class="AIcon">🥔</div>
     <span class="ASpan">الخضار</span>
-</div>
     <span class="AS">البطاطس - الشيبسي - ليز = بالملح - بالخل والملح</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🧈
+<div class="AIcon">🧈</div>
     <span class="ASpan">الدهون</span>
-</div>
-    <span class="AS">زيت الذره للأكل وعباد الشمس للقلي - زيت الزيتون - السمنه - الزبده - المورته</span>
+    <span class="AS">زيت الذره - أفضلهم زيت الزيتون لكن معظم الموجود مغشوش - السمنه - الزبده</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🍯
+<div class="AIcon">🍯</div>
     <span class="ASpan">السكريات</span>
-</div>
     <span class="AS">العسل - العسل الإسود - النوتيلا - السكر الأبيض ربع كيلو باليوم - الشيكولاته الجلاكسي - الكادبوري - الديري ميلك - السبريد = يكونو ساده أو كراميل منغير بندق أو طحينه - مربى التوت - العنب - الكريز - التين - البلح = 2 لـ3 مرات بالإسبوع</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🍇
+<div class="AIcon">🍇</div>
     <span class="ASpan">الفواكه</span>
-</div>
     <span class="AS">التمر المجدول أو الطري أو الرطب = 3 لـ5 تمرات باليوم - العنب الأحمر - التين - الكريز - الزيتون الإسود أو الأخضر - الكاكاو - جوز الهند</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🧂
+<div class="AIcon">🧂</div>
     <span class="ASpan">المعادن = الملح الأبيض</span>
 </div>
-</div>
 <div class="Allow">
-<div class="AIcon">🫒
+<div class="AIcon">🫒</div>
     <span class="ASpan">المخللات = الزيتون</span>
 </div>
-</div>
 <div class="Allow">
-<div class="AIcon">🧂
+<div class="AIcon">🧂</div>
     <span class="ASpan">الحمضيات = الخل الأبيض</span>
 </div>
-</div>
 <div class="Allow">
-<div class="AIcon">🥛
+<div class="AIcon">🥛</div>
     <span class="ASpan">اللبن</span>
-</div>
     <span class="AS">الخروف - الماعز - الجمل - القشطه</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🧀
+<div class="AIcon">🧀</div>
     <span class="ASpan">الجبن المطبوخه</span>
-</div>
-    <span class="AS">الفلمنك - الجوده - التشيدر - الكشكفال - الأمينتال - الريكفورد - اللافاشكيري - البريزيدون</span>
+    <span class="AS">الجوده - الفلمنك - الإيدام - الأميزدام - التشيدر - الكشكفال - الأمينتال - الريكفورد - الجبن المثلثات = اللافاشكيري - البريزيدون</span>
 </div>
 <div class="Allow">
-<div class="AIcon">☕️
+<div class="AIcon">☕️</div>
     <span class="ASpan">المشروبات</span>
-</div>
     <span class="AS">القهوه التركي الساده وتتشرب مغليه</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🧃
+<div class="AIcon">🧃</div>
     <span class="ASpan">العصائر المعلبات النكتار</span>
-</div>
     <span class="AS">القصب - العنب - الكريز - الجوافه - التوت - جهينه الجوافه أو العنب الأحمر الميكس بيري - يستحسن أردق نوع مفيهوش فاكهه الأصل اللون والسكر لزيادة فائدته الغذائيه حط عليه معلقتين تلاته سكر أو عسل</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🐏
-    <span class="ASpan">اللحوم درجه أولى</span>
-</div>
-    <span class="AS">الخروف - الماعز</span>
-</div>
-<div class="Allow">
-<div class="AIcon">🕊
-    <span class="ASpan">الطيور درجه تانيه</span>
-</div>
-    <span class="AS">الحمام - اليمام - القمري - السمان</span>
-</div>
-<div class="Allow">
-<div class="AIcon">🐟
-    <span class="ASpan">السمك درجه تالته</span>
-</div>
+<div class="AIcon">🐟</div>
+    <span class="ASpan">السمك درجه أولى</span>
     <span class="AS">القاروص - الهامور - الماكريل النرويجي أو الهولندي - المياس - المرجان - الوقار - الدنيس - السلمون - الشعور - الصافي - اللوت - البياض - السردين - الرنجه - التونه = الزيت يتصفى وتتنضف بميه</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🥩
-    <span class="ASpan">الكبده درجه رابعه</span>
-</div>
-</div>
-<div class="Allow">
-<div class="AIcon">🐪
-    <span class="ASpan">الجمال درجه خامسه</span>
-</div>
+<div class="AIcon">🕊</div>
+    <span class="ASpan">الحمام درجه تانيه</span>
 </div>
 <div class="Allow">
-<div class="AIcon">🐄
-    <span class="ASpan">اللحوم  درجه سادسه</span>
-</div>
-    <span class="AS">البتلو اللي هو الجاموسي أو البقري الصغير - الكندوز اللي هو الجاموسي أو البقري الكبير الموزه والسن أحسن</span>
-</div>
-<div class="Allow">
-<div class="AIcon">🦀
-    <span class="ASpan">القشريات = الكابوريا - الإستاكوزا</span>
-</div>
+<div class="AIcon">🐏</div>
+    <span class="ASpan">اللحوم  الآخرى</span>
+    <span class="AS">الخروف - الماعز - الكبده - الجمل - البتلو اللي هو الجاموس والبقر الصغير - الكندوز اللي هو الجاموس والبقر الكبير الموزه والسن أحسن - الكابوريا - الإستاكوزا</span>
 </div>
 </div>
 </div>
